@@ -1,0 +1,182 @@
+{
+  "Shappno": {
+    "password": "0ffe1abd1a08215353c233d6e009613e95eec4253832a761af28ff37ac5a150c",
+    "credits": 396,
+    "created": 1791717724.2486522,
+    "guilds": [
+      {
+        "guild_id": "3105581906",
+        "count": 4,
+        "region": "BD",
+        "at": 1791717910.1668506,
+        "clan_id": "3105581906"
+      }
+    ]
+  },
+  "jxe": {
+    "password": "7ff9db95f5fad7abe8c63ee47c094a1df09a15ffa2410ea53078a62e0cb3b985",
+    "credits": 100,
+    "created": 1792655978.8906128,
+    "guilds": [
+      {
+        "guild_id": "3101807266",
+        "guild_name": "",
+        "count": 4,
+        "region": "BD",
+        "at": 1794240097.442974,
+        "clan_id": "3101807266"
+      },
+      {
+        "guild_id": "3105992184",
+        "guild_name": "",
+        "count": 4,
+        "region": "BD",
+        "at": 1794249030.6051762,
+        "clan_id": "3105992184"
+      },
+      {
+        "clan_id": "3105995151",
+        "count": 4,
+        "region": "BD",
+        "at": 1795079491.8103564,
+        "guild_id": "3105995151"
+      },
+      {
+        "guild_id": "3105995151",
+        "clan_id": "3105995151",
+        "count": 4,
+        "region": "BD",
+        "at": 1795097196.011696
+      },
+      {
+        "guild_id": "3105995151",
+        "clan_id": "3105995151",
+        "count": 4,
+        "region": "BD",
+        "at": 1795596032.8936622
+      },
+      {
+        "guild_id": "3105995151",
+        "clan_id": "3105995151",
+        "count": 4,
+        "region": "BD",
+        "at": 1795600978.6790767
+      },
+      {
+        "guild_id": "3105995151",
+        "clan_id": "3105995151",
+        "count": 4,
+        "region": "BD",
+        "at": 1795678681.0431452
+      },
+      {
+        "guild_id": "3105995151",
+        "clan_id": "3105995151",
+        "count": 4,
+        "region": "BD",
+        "at": 1795681628.2394614
+      },
+      {
+        "guild_id": "3105995151",
+        "clan_id": "3105995151",
+        "count": 4,
+        "region": "BD",
+        "at": 1795697907.4700515
+      },
+      {
+        "guild_id": "3105995151",
+        "clan_id": "3105995151",
+        "count": 4,
+        "region": "BD",
+        "at": 1795703335.8005505
+      },
+      {
+        "guild_id": "3105995151",
+        "clan_id": "3105995151",
+        "count": 4,
+        "region": "BD",
+        "at": 1795706791.1122866
+      },
+      {
+        "guild_id": "3105995151",
+        "clan_id": "3105995151",
+        "count": 4,
+        "region": "BD",
+        "at": 1795708628.6914506
+      },
+      {
+        "guild_id": "3105995151",
+        "clan_id": "3105995151",
+        "count": 4,
+        "region": "BD",
+        "at": 1795709106.0639062
+      },
+      {
+        "guild_id": "3105995151",
+        "clan_id": "3105995151",
+        "count": 4,
+        "region": "BD",
+        "at": 1795770806.0476298
+      },
+      {
+        "guild_id": "3105992184",
+        "clan_id": "3105992184",
+        "count": 4,
+        "region": "BD",
+        "at": 1795770927.327452
+      },
+      {
+        "guild_id": "3105995151",
+        "clan_id": "3105995151",
+        "count": 4,
+        "region": "BD",
+        "at": 1795774029.5107825
+      }
+    ]
+  },
+  "jahid": {
+    "username": "jahid",
+    "guilds": [
+      {
+        "guild_id": "3105992184",
+        "clan_id": "3105992184"
+      }
+    ]
+  },
+  "admin": {
+    "password": "765c8a37c3bf35a626b74a720503b2540653165638d6007b70cee786fdef0923",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1795000000
+  },
+  "jisan": {
+    "password": "0ffe1abd1a08215353c233d6e009613e95eec4253832a761af28ff37ac5a150c",
+    "is_admin": false,
+    "credits": 100,
+    "guilds": [
+      {
+        "guild_id": "3107777974",
+        "clan_id": "3107777974",
+        "count": 4,
+        "region": "BD",
+        "at": 1796051831.995636
+      },
+      {
+        "guild_id": "3107460221",
+        "clan_id": "3107460221",
+        "count": 4,
+        "region": "BD",
+        "at": 1796056201.1422164
+      },
+      {
+        "guild_id": "3107460221",
+        "clan_id": "3107460221",
+        "count": 4,
+        "region": "BD",
+        "at": 1796058571.7471054
+      }
+    ],
+    "created": 1796051815.9878197
+  }
+}
